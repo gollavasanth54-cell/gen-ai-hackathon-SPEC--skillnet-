@@ -1,0 +1,5 @@
+{
+  "name": "CodeRefine AI",
+  "description": "A generative AI-powered code review and optimization engine that provides detailed analysis, optimizations, and quality scoring for Python, JavaScript, and Java code.",
+  "requestFramePermissions": []
+}
